@@ -198,7 +198,7 @@ if (contactForm && formStatus) {
     const message = String(data.get("message") || "").trim();
 
     if (!name || !email || !message || !contactForm.checkValidity()) {
-      formStatus.style.color = "#f5f5f5";
+      formStatus.style.color = "#fca5a5";
       formStatus.textContent = "Please fill in every field with a valid email address.";
       const firstInvalid = contactForm.querySelector(":invalid");
       if (firstInvalid) firstInvalid.focus();
